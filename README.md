@@ -2,7 +2,7 @@
 
 [![license: MIT](https://img.shields.io/badge/license-MIT-22d3ee)](LICENSE)
 [![platform: Tistory](https://img.shields.io/badge/platform-Tistory-0ea5e9)](https://tistory.github.io/document-tistory-skin/)
-[![v1.0](https://img.shields.io/badge/version-1.0-f59e0b)](dist/cosmos-deep-pointer-skin_v1.0.zip)
+[![v1.1](https://img.shields.io/badge/version-1.1-f59e0b)](dist/cosmos-deep-pointer-skin_v1.1.zip)
 
 ![preview1600](docs/images/preview1600.jpg)
 
@@ -59,3 +59,10 @@ SKIN ─┬─ index.xml        ← 스킨 정보(이름/버전/제작자/기본
 ## 라이선스
 
 MIT + 출처 표기(킨쿤 / sovit79). 자유롭게 수정·재배포하되 저작권 표시는 남긴다.
+
+## v1.1 변경 기록 (2026-12-08)
+
+- **라이트 테마 가독성**: 다크 전용이던 명도 룰(사이드 최근글 탭/제목, 방문자 TOTAL, 카테고리 링크, 도크 버튼)에 `html:not([data-ux-theme=dark])` 폴백 추가 — 흰 카드 위 흰 글자 실종 문제 해소.
+- **다크 최근글 위계**: 제목은 밝게(#dfe8f7), 날짜는 보조(#8b98ad)로 정상화. 이 글 조회 칩·댓글 작성자명·이름카드도 다크 대비 통과.
+- **댓글 편집기**: `.tt-cmt`에 고정돼 있던 검은 글자색을 테마별로 덮어라이트/다크 모두 입력 텍스트가 보입니다.
+- **스레드(Threads) 공유 버튼** 추가: 클릭 시 작성 창이 제목+링크와 함께 바로 열립니다.
